@@ -78,3 +78,5 @@ Email [mr.ryanwilson@gmail.com](mailto:mr.ryanwilson@gmail.com).
 The app does not create an account and does not send data to Carriage. Settings, saved searches, rules files, and the optional log stay on your computer. Messages go only to the address you choose.
 
 [Privacy policy](PRIVACY.md)
+
+<a href="https://github.com/mr-wilson/CarriageHL7/releases/download/carriage-era-0.1.0/CarriageERA-0.1.0-x64.msi"></a>
