@@ -2,17 +2,13 @@
 
 CarriageHL7 sends and receives HL7 v2 over MLLP. Open a file, read it field by field, search it, compare two messages, check it against a site agreement, send, and answer what arrives.
 
-The Windows edition is sold in the Microsoft Store for a nominal fee, and a purchase includes a 30-day trial. The Mac and Linux downloads are free. If there is enough interest, I will make CarriageHL7 available on the Apple App Store.
+The Windows edition is sold in the Microsoft Store for a nominal fee, and a purchase includes a 30-day trial. The Linux download is free. CarriageHL7 for Mac is distributed through the Apple App Store.
 
 ![Send. The message is on the left, the fields are on the right, and the send options are along the bottom.](images/send.png)
 
 ![Listen. Received messages stay in their own list, with the reply along the bottom.](images/listen.png)
 
 [Get CarriageHL7 for Windows](https://apps.microsoft.com/detail/9MT80L709S60)
-
-The Mac build is an Apple Silicon disk image. Open it and drag CarriageHL7 to Applications. macOS blocks the first launch because the app is not notarized. Control-click CarriageHL7, choose Open, then choose Open again.
-
-[Download CarriageHL7 for Mac](https://github.com/mr-wilson/CarriageHL7/releases/latest/download/CarriageHL7.dmg)
 
 The Linux build is an x86-64 tarball. Unpack it and run `./run.sh samples/09-search.hl7`. On Ubuntu, install the window libraries first: `libxkbcommon0` `libwayland-client0` `libx11-6` `libxcb1` `libxcursor1` `libxrandr2` `libxi6` `libegl1` `libgl1` `libvulkan1` `mesa-vulkan-drivers` `xvfb`. With no display, `run.sh` uses Xvfb.
 
