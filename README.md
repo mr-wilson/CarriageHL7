@@ -2,19 +2,31 @@
 
 CarriageHL7 sends and receives HL7 v2 over MLLP. Open a file, read it field by field, search it, compare two messages, check it against a site agreement, send, and answer what arrives.
 
-The Windows edition is sold in the Microsoft Store for a nominal fee, and a purchase includes a 30-day trial. The Linux download is free. CarriageHL7 for Mac is distributed through the Apple App Store.
+The Windows edition is sold in the Microsoft Store for a nominal fee, and a purchase includes a 30-day trial. The Mac and Linux downloads are free. CarriageHL7 for Mac is a GitHub disk image.
 
-![Send. The message is on the left, the fields are on the right, and the send options are along the bottom.](images/send.png)
+![Send. A synthetic ADT A01 is on the left, the fields are on the right, Find is above the message, and the send options are along the bottom.](images/send.png)
 
-![Listen. Received messages stay in their own list, with the reply along the bottom.](images/listen.png)
+![Listen. The received synthetic ADT A01 stays in its own list, with Listen local on 127.0.0.1 and reply AA.](images/listen.png)
 
 [Get CarriageHL7 for Windows](https://apps.microsoft.com/detail/9MT80L709S60)
 
-The Linux build is an x86-64 tarball. Unpack it and run `./run.sh samples/09-search.hl7`. On Ubuntu, install the window libraries first: `libxkbcommon0` `libwayland-client0` `libx11-6` `libxcb1` `libxcursor1` `libxrandr2` `libxi6` `libegl1` `libgl1` `libvulkan1` `mesa-vulkan-drivers` `xvfb`. With no display, `run.sh` uses Xvfb.
+The Mac build is an Apple Silicon disk image from the latest GitHub release, tag `macos-1.0.13`, asset `CarriageHL7.dmg`. Open it and drag CarriageHL7 to Applications. The first launch may need Control-click, then Open, until the DMG is notarized.
+
+[Download CarriageHL7 for Mac](https://github.com/mr-wilson/CarriageHL7/releases/download/macos-1.0.13/CarriageHL7.dmg)
+
+The Linux build is an x86-64 tarball on the `linux-x64` release. That asset is currently CarriageHL7 1.0.7, the same tarball as tag `linux-1.0.7`. Unpack it and run `./run.sh samples/09-search.hl7`. On Ubuntu, install the window libraries first: `libxkbcommon0` `libwayland-client0` `libx11-6` `libxcb1` `libxcursor1` `libxrandr2` `libxi6` `libegl1` `libgl1` `libvulkan1` `mesa-vulkan-drivers` `xvfb`. With no display, `run.sh` uses Xvfb.
 
 [Download CarriageHL7 for Linux](https://github.com/mr-wilson/CarriageHL7/releases/download/linux-x64/carriage-linux-x64.tar.gz)
 
+First run: Open a sample HL7 file, or paste one message. Click Listen so the app listens on this computer. Return to Send, leave Address as `localhost` and Port `2575`, leave Await reply on, choose Current, and click Send. Read the AA acknowledgement under the message.
+
 Publisher: Carriage · [Ryan Wilson on LinkedIn](https://www.linkedin.com/in/mrryanwilson/)
+
+## Demo
+
+A 58-second recording of the real app with a synthetic ADT A01: inspect PID-5, Listen locally, Send, and read the AA acknowledgement.
+
+[Watch the demo](demo/carriagehl7-send-listen.mp4)
 
 ## Features
 
