@@ -1,16 +1,16 @@
 # Launch gap list
 
-Prepared 20 December 2026. Nothing in this note has been applied to GitHub settings, signing, notarization, or store listings.
+Prepared 20 December 2026. GitHub topics, description, issues, signing, notarization, and store listings were not changed.
 
 ## Public download page
 
-Current README claims versus verified releases:
+The owner asked to withdraw the Mac DMG and pause Mac builds while CarriageHL7 is prepared for the Apple App Store. The landing page must not claim that the Mac edition is already on the App Store, and it must not link a GitHub DMG.
 
-| Platform | README before this change | Verified now |
-|---|---|---|
-| Mac | "distributed through the Apple App Store" | GitHub DMG. Latest Mac tag `macos-1.0.13`, asset `CarriageHL7.dmg`, URL `https://github.com/mr-wilson/CarriageHL7/releases/download/macos-1.0.13/CarriageHL7.dmg`. GitHub `/releases/latest` currently resolves to that same Mac release. |
-| Windows | Microsoft Store `https://apps.microsoft.com/detail/9MT80L709S60` | Unchanged. Listing still live. |
-| Linux | `linux-x64` tarball | Tag `linux-x64` still holds `carriage-linux-x64.tar.gz`. Release notes say current build is CarriageHL7 1.0.7. Same bytes as tag `linux-1.0.7`. |
+| Platform | Public download |
+|---|---|
+| Mac | No GitHub DMG. Planned for the Apple App Store. Not submitted in this pass. |
+| Windows | Microsoft Store `https://apps.microsoft.com/detail/9MT80L709S60` |
+| Linux | `linux-x64` tarball `carriage-linux-x64.tar.gz`, currently CarriageHL7 1.0.7 |
 
 The current app has no Generate button. First-run copy on the README uses Open or Paste, Listen, Send, and AA.
 
@@ -28,22 +28,11 @@ Proposed later, do not apply until asked:
 - Description: `CarriageHL7 sends, reads, and listens for HL7 v2 over MLLP.`
 - Leave issues disabled
 
-## Mac notarization, not started
+## Mac distribution
 
-The published DMG is Apple Silicon, ad-hoc signed (`codesign --sign -` in `packaging/macos/pack-dmg.sh`), and not notarized. Remaining steps:
+GitHub DMG builds are paused. The previous DMG path was Apple Silicon, ad-hoc signed, and not notarized. The planned Mac path is the Apple App Store, not a notarized GitHub DMG.
 
-1. Developer ID signing. Replace the ad-hoc identity with a Developer ID Application certificate. Sign the app with hardened runtime and a timestamp, for example:
-   `codesign --force --options runtime --timestamp --sign "Developer ID Application: <Name> (<TeamID>)" CarriageHL7.app`
-   Then rebuild or re-sign the disk image if the image itself is signed.
-2. Notary submission with `notarytool`:
-   `xcrun notarytool submit dist/CarriageHL7.dmg --keychain-profile <profile> --wait`
-   or the Apple ID / team / app-specific password form of the same command.
-3. Stapling:
-   `xcrun stapler staple dist/CarriageHL7.dmg`
-   and staple the `.app` if it was submitted separately.
-   Confirm with `xcrun stapler validate` and `spctl --assess --type execute`.
-
-Do not change signing until asked.
+If a GitHub DMG is restored later, notarization would still need Developer ID signing, `notarytool`, and stapling. That work is not the current plan.
 
 ## Mac App Store
 
@@ -69,7 +58,7 @@ Public page: https://apps.microsoft.com/detail/9MT80L709S60
 
 New icon source: private repo `packaging/macos/icon-source.svg` at commit `bbfb85d` (`feat(macos): build icon from segment SVG`). Dark teal rounded square `#035C55`, three pipe-delimited rows, middle row mint `#93DBB0`, white vertical bars.
 
-- Latest Mac DMG `macos-1.0.13` contains that new icon in `CarriageHL7.icns`.
+- The last published Mac DMG, `macos-1.0.13`, contained that new icon in `CarriageHL7.icns`.
 - Windows package assets under `packaging/windows/Assets` (`StoreLogo.png`, `Square150x150Logo.png`, `Square44x44Logo.png`) are still the old C icon.
 - Microsoft Store listing still shows the old C icon.
 - Landing-page screenshots show the Linux window chrome. They do not show the Windows Store tile.

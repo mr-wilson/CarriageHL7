@@ -11,4 +11,4 @@ A short demo with a synthetic ADT A01: https://github.com/mr-wilson/CarriageHL7/
 Downloads and notes: https://github.com/mr-wilson/CarriageHL7
 Windows Store: https://apps.microsoft.com/detail/9MT80L709S60
 
-Mac is a GitHub DMG. Linux is a tarball. Please use synthetic messages only.
+Linux is a tarball. Mac is planned for the Apple App Store. Please use synthetic messages only.

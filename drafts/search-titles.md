@@ -8,7 +8,7 @@ CarriageHL7 opens an HL7 v2 file and sends the current message over MLLP.
 Set the address and port, leave Await reply on, and click Send.
 A local Listen on 127.0.0.1 is enough for a first check.
 The demo uses a synthetic ADT A01, not a real patient.
-Windows is on the Microsoft Store. Mac and Linux downloads are on GitHub.
+Windows is on the Microsoft Store. The Linux download is on GitHub. Mac is planned for the Apple App Store.
 
 ## Read an HL7 ACK
 

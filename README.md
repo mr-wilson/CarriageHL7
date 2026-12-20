@@ -2,17 +2,13 @@
 
 CarriageHL7 sends and receives HL7 v2 over MLLP. Open a file, read it field by field, search it, compare two messages, check it against a site agreement, send, and answer what arrives.
 
-The Windows edition is sold in the Microsoft Store for a nominal fee, and a purchase includes a 30-day trial. The Mac and Linux downloads are free. CarriageHL7 for Mac is a GitHub disk image.
+The Windows edition is sold in the Microsoft Store for a nominal fee, and a purchase includes a 30-day trial. The Linux download is free. CarriageHL7 for Mac is planned for the Apple App Store.
 
 ![Send. A synthetic ADT A01 is on the left, the fields are on the right, Find is above the message, and the send options are along the bottom.](images/send.png)
 
 ![Listen. The received synthetic ADT A01 stays in its own list, with Listen local on 127.0.0.1 and reply AA.](images/listen.png)
 
 [Get CarriageHL7 for Windows](https://apps.microsoft.com/detail/9MT80L709S60)
-
-The Mac build is an Apple Silicon disk image from the latest GitHub release, tag `macos-1.0.13`, asset `CarriageHL7.dmg`. Open it and drag CarriageHL7 to Applications. The first launch may need Control-click, then Open, until the DMG is notarized.
-
-[Download CarriageHL7 for Mac](https://github.com/mr-wilson/CarriageHL7/releases/download/macos-1.0.13/CarriageHL7.dmg)
 
 The Linux build is an x86-64 tarball on the `linux-x64` release. That asset is currently CarriageHL7 1.0.7, the same tarball as tag `linux-1.0.7`. Unpack it and run `./run.sh samples/09-search.hl7`. On Ubuntu, install the window libraries first: `libxkbcommon0` `libwayland-client0` `libx11-6` `libxcb1` `libxcursor1` `libxrandr2` `libxi6` `libegl1` `libgl1` `libvulkan1` `mesa-vulkan-drivers` `xvfb`. With no display, `run.sh` uses Xvfb.
 

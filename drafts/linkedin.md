@@ -12,4 +12,4 @@ Demo: https://github.com/mr-wilson/CarriageHL7/blob/main/demo/carriagehl7-send-l
 GitHub: https://github.com/mr-wilson/CarriageHL7
 Windows: https://apps.microsoft.com/detail/9MT80L709S60
 
-Mac is an Apple Silicon DMG on GitHub. Linux is an x86-64 tarball. Use test messages, not real patient data.
+Linux is an x86-64 tarball. Mac is planned for the Apple App Store. Use test messages, not real patient data.
